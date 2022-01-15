@@ -1,3 +1,6 @@
-#### Welcome to the Avengers-curso wiki!
+# Welcome to the Avengers-curso wiki!
 
 Hola mundo
+
+### Para mayor información
+Escribame aquí
