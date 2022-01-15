@@ -1,5 +1,5 @@
-# Header
+# Home
 
-## Body
+1. Información
 
 ### Footer
